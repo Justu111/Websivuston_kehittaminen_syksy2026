@@ -1,0 +1,495 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #F7F5F0;
+    color: #222222;
+    font-family: Arial, sans-serif;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 6%;
+    border-bottom: 1px solid #D8CBB9;
+}
+
+.logo h1 {
+    font-size: 24px;
+    letter-spacing: 3px;
+    margin: 0;
+}
+
+.logo p {
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: #A58B60;
+    margin: 5px 0 0;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #222222;
+    font-size: 15px;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #A58B60;
+}
+.hero {
+    min-height: 75vh;
+    background-color: #D8CBB9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.hero-content h2 {
+    font-size: clamp(32px, 5vw, 56px);
+    font-weight: 400;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 35px;
+}
+
+.hero-button {
+    display: inline-block;
+    background-color: #222222;
+    color: white;
+    padding: 16px 32px;
+    text-decoration: none;
+    letter-spacing: 2px;
+    transition: background-color 0.3s;
+}
+
+.hero-button:hover {
+    background-color: #A58B60;
+}
+.intro {
+    text-align: center;
+    padding: 100px 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.section-label {
+    color: #A58B60;
+    font-size: 12px;
+    letter-spacing: 4px;
+}
+
+.intro h2 {
+    font-size: clamp(26px, 4vw, 36px);
+    font-weight: 400;
+    margin: 20px 0;
+}
+
+.intro p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #666666;
+}
+
+.intro::after {
+    content: "";
+    display: block;
+    width: 50px;
+    height: 2px;
+    background-color: #A58B60;
+    margin: 35px auto 0;
+}
+.footer {
+    background-color: #222222;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 50px 6% 25px;
+}
+
+.footer h2 {
+    font-size: 22px;
+    letter-spacing: 3px;
+    margin: 0;
+}
+
+.footer-subtitle {
+    color: #A58B60;
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-top: 10px;
+}
+
+.footer hr {
+    border: 0;
+    border-top: 1px solid #555555;
+    margin: 30px 0 25px;
+}
+
+.copyright {
+    font-size: 13px;
+    color: #CCCCCC;
+}
+.page-heading {
+    text-align: center;
+    padding: 80px 20px 60px;
+}
+
+.page-heading h2 {
+    font-size: clamp(32px, 5vw, 48px);
+    font-weight: 400;
+    letter-spacing: 2px;
+    margin: 20px 0;
+}
+
+.page-heading p {
+    font-size: 17px;
+    color: #666666;
+    line-height: 1.8;
+}
+.property-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    padding: 0 6% 80px;
+}
+
+.property-card {
+    background-color: #FFFFFF;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.property-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+.property-image {
+    height: 280px;
+    background-color: #D8CBB9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #665744;
+}
+
+.property-info {
+    padding: 25px;
+}
+
+.property-status {
+    color: #92764C;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.property-info h3 {
+    font-size: 24px;
+    font-weight: 400;
+    margin: 15px 0 10px;
+}
+
+.property-info p {
+    color: #666666;
+    line-height: 1.6;
+}
+
+.property-details {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid #D8CBB9;
+    border-bottom: 1px solid #D8CBB9;
+    padding: 15px 0;
+    margin: 20px 0;
+}
+.gallery-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px 80px;
+}
+
+.gallery-placeholder {
+    height: 500px;
+    background-color: #D8CBB9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #665744;
+    font-size: 24px;
+    letter-spacing: 3px;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+    width: 10%;
+}
+.photo-gallery {
+    padding: 0 6% 80px;
+}
+
+.photo-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.photo-placeholder {
+    aspect-ratio: 4 / 3;
+    background-color: #D8CBB9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #665744;
+    letter-spacing: 2px;
+    transition: transform 0.3s;
+}
+
+.photo-placeholder:hover {
+    transform: scale(1.03);
+}
+.about-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+    padding: 0 6% 100px;
+}
+
+.about-image {
+    min-height: 450px;
+    background-color: #D8CBB9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #665744;
+}
+
+.about-content h2 {
+    font-size: clamp(28px, 4vw, 40px);
+    font-weight: 400;
+    margin: 20px 0;
+}
+
+.about-content p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #666666;
+}
+.contact-section {
+    background-color: #EDE8E0;
+    padding: 0 20px 100px;
+}
+
+.contact-form {
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 40px;
+    background-color: #FFFFFF;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form label {
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 15px;
+    border: 1px solid #D8CBB9;
+    background-color: #F7F5F0;
+    font-family: inherit;
+    font-size: 15px;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: 2px solid #A58B60;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-button {
+    background-color: #222222;
+    color: #FFFFFF;
+    border: none;
+    padding: 18px;
+    font-size: 15px;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.contact-button:hover {
+    background-color: #A58B60;
+}
+@media (max-width: 1024px) {
+    .property-grid,
+    .photo-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .property-grid,
+    .photo-grid {
+        grid-template-columns: 1fr;
+    }
+}
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 25px;
+        padding: 20px;
+    }
+
+    .logo {
+        text-align: center;
+    }
+
+    .nav-links {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px 25px;
+        text-align: center;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+}
+@media (max-width: 768px) {
+    .hero {
+        min-height: 60vh;
+    }
+
+    .intro {
+        padding: 60px 20px;
+    }
+
+    .page-heading {
+        padding: 50px 20px 40px;
+    }
+
+    .about-section {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding-bottom: 60px;
+    }
+
+    .about-image {
+        min-height: 280px;
+    }
+
+    .gallery-placeholder {
+        height: 280px;
+    }
+
+    .contact-form {
+        padding: 25px;
+    }
+
+    .contact-section {
+        padding-bottom: 60px;
+    }
+}
+.property-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+.property-button {
+    display: block;
+    background-color: #222222;
+    color: #FFFFFF;
+    text-decoration: none;
+    text-align: center;
+    padding: 15px 20px;
+    margin-top: 25px;
+    letter-spacing: 1px;
+    transition: background-color 0.3s;
+}
+
+.property-button:hover {
+    background-color: #A58B60;
+}
+.property-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.property-info {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.property-button {
+    margin-top: auto;
+}
+.hero {
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.35),
+        rgba(0, 0, 0, 0.35)
+    ), url("images/vantaa/vantaa-4.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #FFFFFF;
+}
+.gallery-image {
+    width: 100%;
+    height: 550px;
+    object-fit: cover;
+    display: block;
+}
+
+@media (max-width: 768px) {
+    .gallery-image {
+        height: 280px;
+    }
+}
+.photo-item img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.photo-item img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+.about-image img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    display: block;
+}
+
+@media (max-width: 768px) {
+    .about-image img {
+        height: 280px;
+    }
+}
